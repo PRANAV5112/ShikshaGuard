@@ -1,0 +1,39 @@
+{
+    "timestamp": "20260523_085000",
+    "metrics": {
+        "validator": {
+            "model": "RandomForestClassifier",
+            "test_accuracy": 0.9725,
+            "cv_accuracy_mean": 0.9758,
+            "cv_accuracy_std": 0.0041,
+            "n_train": 4797,
+            "n_test": 1200,
+            "classes": [
+                "Accept",
+                "Flag",
+                "Reject"
+            ]
+        },
+        "forecaster": {
+            "model": "XGBRegressor",
+            "mae_students": 26.62,
+            "rmse_students": 73.46,
+            "mape": 0.0273,
+            "r2_score": 0.9956,
+            "n_train": 4797,
+            "n_test": 1200
+        },
+        "anomaly_detector": {
+            "model": "IsolationForest",
+            "contamination": 0.08,
+            "training_anomalies_detected": 480,
+            "training_anomaly_pct": 8.0,
+            "precision_reject": 0.1708,
+            "recall_reject": 0.0831,
+            "f1_reject": 0.1118,
+            "precision_non_accept": 0.825,
+            "recall_non_accept": 0.1006,
+            "f1_non_accept": 0.1793
+        }
+    }
+}

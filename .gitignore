@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python environment and cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+*.log
+
+# Local environment variables and DB
+.env
+*.db
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
